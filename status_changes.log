@@ -1,0 +1,6 @@
+[2026-06-21 12:06:23] Initial check for https://this-site-does-not-exist-12345.com: DOWN
+[2026-06-21 12:06:23] Initial check for https://github.com: UP
+[2026-06-21 12:06:23] Initial check for https://www.specialized.com: UP
+[2026-06-21 12:06:23] Initial check for https://httpbin.org/status/500: DOWN
+[2026-06-21 12:06:23] Initial check for https://google.com: UP
+[2026-06-21 12:06:23] Initial check for https://yandex.ru: UP

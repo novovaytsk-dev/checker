@@ -1,0 +1,13 @@
+URL,StatusCode,ResponseTimeMs,Status,Timestamp
+https://this-site-does-not-exist-12345.com,,0.0,DOWN,2026-06-21 12:06:21
+https://github.com,200,880.03,UP,2026-06-21 12:06:21
+https://www.specialized.com,200,118.5,UP,2026-06-21 12:06:21
+https://httpbin.org/status/500,503,1174.83,DOWN,2026-06-21 12:06:21
+https://google.com,200,578.67,UP,2026-06-21 12:06:21
+https://yandex.ru,200,671.0,UP,2026-06-21 12:06:21
+https://this-site-does-not-exist-12345.com,,0.0,DOWN,2026-06-21 12:08:23
+https://github.com,200,868.15,UP,2026-06-21 12:08:23
+https://www.specialized.com,200,123.57,UP,2026-06-21 12:08:23
+https://httpbin.org/status/500,503,1230.86,DOWN,2026-06-21 12:08:23
+https://google.com,200,514.83,UP,2026-06-21 12:08:23
+https://yandex.ru,200,660.62,UP,2026-06-21 12:08:23

@@ -1,0 +1,6 @@
+https://www.specialized.com
+google.com
+https://github.com
+yandex.ru
+this-site-does-not-exist-12345.com
+httpbin.org/status/500

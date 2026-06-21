@@ -1,0 +1,8 @@
+{
+    "https://this-site-does-not-exist-12345.com": "DOWN",
+    "https://github.com": "UP",
+    "https://www.specialized.com": "UP",
+    "https://httpbin.org/status/500": "DOWN",
+    "https://google.com": "UP",
+    "https://yandex.ru": "UP"
+}
